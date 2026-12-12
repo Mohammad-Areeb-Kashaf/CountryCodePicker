@@ -14,6 +14,8 @@ dependencies:
   collection: ^1.15.0
   diacritic: ^0.1.5
 
+  material_ui: any
+  cupertino_ui: any
 flutter:
   assets:
     - flags/
